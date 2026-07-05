@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>RVN CLUB</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div id="promo-popup" class="popup-overlay">
+  <div class="popup-box">
+    <button class="close-popup-btn" onclick="closePopup()">✕</button>
+    <div class="popup-content">
+      <h2>PENGUMUMAN</h2>
+      <h3>PAID PROMOTE JULI</h3>
+      <p>Slot Paid Promote Regular untuk bulan Juli sudah dibuka! Segera amankan slot untuk mempromosikan agensi dan event kamu di seluruh platform official RVN CLUB.</p>
+      
+      <button class="btn-solid" onclick="closePopup(); switchPage('page-paidpromote')">LIHAT PRICELIST ➔</button>
+    </div>
+  </div>
+</div>
+
+<div id="report-popup" class="popup-overlay">
+  <div class="popup-box">
+    <button class="close-popup-btn" onclick="closeReportPopup()">✕</button>
+    <div class="popup-content">
+      <h2>TUJUAN LAPORAN</h2>
+      <div class="divider"></div>
+      <p style="font-size: 12px; color: #aaa; margin-bottom: 25px; line-height: 1.6;">Silakan pilih salah satu grup laporan dibawah ini yang sesuai untuk menangani laporan Anda:</p>
+      
+      <button class="btn-solid" style="width: 100%; margin-bottom: 15px;" onclick="window.open('LINK_GRUP_PUSAT', '_blank')">
+        CASE REPORT CENTRE (PUSAT)
+      </button>
+      
+      <button class="btn-outline" style="width: 100%;" onclick="window.open('LINK_GRUP_NEWS', '_blank')">
+        REPORT NEWS DEPARTMENT
+      </button>
+    </div>
+  </div>
+</div>
+
+<header class="global-header">
+  <div class="announcement-bar">
+    <div class="announce-label">INFO</div>
+    <div class="marquee-wrapper">
+      <div class="marquee-text">
+        Slot Paid Promote Regular & Instan Resmi Dibuka! 
+        <span class="bullet">✦</span> 
+        Promosikan Agensi Kamu di Seluruh Platform Official RVN CLUB 
+        <span class="bullet">✦</span> 
+        Gunakan Layanan "Complaint & Report" Jika Menemukan Pelanggaran.
+      </div>
+    </div>
+  </div>
+
+ <nav class="navbar">
+    <div class="menu-btn" onclick="toggleMenu()">☰ </div>
+    <div class="nav-logo">RVN CLUB</div>
+    <div style="width: 70px;"></div> </nav>
+</header>
+
+<div id="side-menu" class="side-menu">
+  <div class="menu-header">
+    <span>NAVIGATION</span>
+    <button class="close-btn" onclick="toggleMenu()">✕</button>
+  </div>
+  
+  <a href="#" class="menu-link" onclick="switchPage('page-home')">HOME</a>
+  <a href="#" class="menu-sub-link" onclick="switchPage('page-about')">↳ About RVN</a>
+  <a href="#" class="menu-sub-link" onclick="switchPage('page-history')">↳ History</a>
+  <a href="#" class="menu-sub-link" onclick="switchPage('page-executive')">↳ Executive</a>
+  
+  <a href="#" class="menu-link" onclick="switchPage('page-service')">SERVICES</a>
+  <a href="#" class="menu-sub-link" onclick="switchPage('page-paidpromote')">↳ Paid Promote</a>
+  <a href="#" class="menu-sub-link" onclick="switchPage('page-report')">↳ Complaint & Report</a>
+</div>
+
+<main class="content-area">
+
+  <div id="page-home" class="page-section active">
+    <div class="page-header">
+      <h1>WELCOME TO RVN CLUB</h1>
+      
+    </div>
+    <div class="page-body text-center">
+      <p style="font-size: 15px; margin-bottom: 10px; font-weight: bold;">The Best Role Voice Note Organization</p>
+      <p style="color: #aaa; margin-bottom: 30px; font-size: 13px;">Creative Roleplay Agency & Exciting Weekly Events</p>
+      
+      <div style="background: #111; border: 1px solid #333; padding: 30px 20px; border-radius: 8px; margin-top: 40px; box-shadow: 0 10px 20px rgba(0,0,0,0.5);">
+        <h3 style="margin-bottom: 10px; font-size: 16px; letter-spacing: 1px;">BUTUH LAYANAN KAMI?</h3>
+        <p style="font-size: 12px; color: #888; margin-bottom: 25px;">Akses cepat untuk pendaftaran Paid Promote atau pelaporan via Report Center.</p>
+        <button class="btn-solid" onclick="switchPage('page-service')">BUKA MENU SERVICES ➔</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="page-about" class="page-section">
+    <div class="page-header">
+      <h1>ABOUT RVN CLUB</h1>
+      <div class="divider"></div>
+    </div>
+    <div class="page-body">
+      <p><strong>RVN CLUB</strong> adalah organisasi digital terkemuka yang mengkhususkan diri dalam manajemen komunitas eksklusif, pusat informasi terintegrasi, dan layanan kreatif strategis di dalam ekosistem Role Voice Note (RVN).</p>
+      <p>Sejak awal berdiri, kami telah memposisikan diri sebagai entitas yang menjunjung tinggi profesionalitas, privasi, dan standar operasional tingkat tinggi dalam dunia virtual. Kami hadir dengan visi untuk merevolusi cara komunitas digital berinteraksi dan berorganisasi.</p>
+    </div>
+  </div>
+
+  <div id="page-history" class="page-section">
+    <div class="page-header">
+      <h1>OUR HISTORY</h1>
+      <div class="divider"></div>
+    </div>
+    <div class="page-body text-center">
+      <div class="timeline-year">2026</div>
+      <div class="timeline-line"></div>
+      <p class="history-text">RVN CLUB berhasil mengukuhkan posisinya di dunia RVN. Pada bulan Maret 2026, RVN CLUB kembali sukses menggelar RVN COVER COMPETITION dengan lagu GO  dari BLACKPINK yang disambut antusiasme tinggi oleh audiens. Kepercayaan publik ini terlihat dari pencapaian angka penjualan tertinggi pada kuartal pertama tahun 2026 yang menembus angka 600 pelanggan. RVN CLUB juga secara resmi menjadi sponsor utama dalam ajang penghargaan bergengsi milik DXT LABELS, yaitu  DXT MUSIC AWARDS.
+</p>
+    </div>
+  </div>
+
+  <div id="page-service" class="page-section">
+    <div class="page-header">
+      <h1>OUR SERVICES</h1>
+      <p style="text-align: center; color: #888; font-size: 13px;">Pilih layanan yang Anda butuhkan di bawah ini.</p>
+    </div>
+    <div class="page-body service-grid">
+      <div class="service-card" onclick="switchPage('page-paidpromote')">
+        <h3>PAID PROMOTE</h3>
+        <p>Layanan promosi agensi dan event di jaringan official RVN CLUB.</p>
+        <span class="btn-text">OPEN ➔</span>
+      </div>
+      <div class="service-card" onclick="switchPage('page-report')">
+        <h3>REPORT CENTER</h3>
+        <p>Layanan pengaduan publik untuk menjaga ekosistem RVN.</p>
+        <span class="btn-text">OPEN ➔</span>
+      </div>
+    </div>
+  </div>
+
+ <div id="page-paidpromote" class="page-section">
+    <div class="page-header">
+      <h1>PAID PROMOTE</h1>
+      <div class="divider"></div>
+    </div>
+    <div class="page-body text-center">
+      
+      <div class="countdown-wrapper">
+        <p class="countdown-title">PENUTUPAN PAID PROMOTE JULI</p>
+        <div class="countdown-container">
+          <div class="time-box">
+            <span id="days">00</span>
+            <span class="time-label">HARI</span>
+          </div>
+          <span class="colon">:</span>
+          <div class="time-box">
+            <span id="hours">00</span>
+            <span class="time-label">JAM</span>
+          </div>
+          <span class="colon">:</span>
+          <div class="time-box">
+            <span id="minutes">00</span>
+            <span class="time-label">MENIT</span>
+          </div>
+          <span class="colon">:</span>
+          <div class="time-box">
+            <span id="seconds">00</span>
+            <span class="time-label">DETIK</span>
+          </div>
+        </div>
+      </div>
+ 
+      <h3 style="margin-bottom: 20px;">SLOT JULI DIBUKA</h3>
+      <p style="color: #ccc; margin-bottom: 30px; font-size: 14px;">Promosikan agensi, event, atau audisi Anda kepada audiens tertarget di seluruh jaringan RVN CLUB.</p>
+      
+      <div class="price-box" onclick="switchPage('page-regular')" style="cursor: pointer; transition: 0.3s; background: #111; border: 1px solid #333; padding: 20px; border-radius: 8px; margin-bottom: 15px;">
+        <h4 style="font-size: 14px; color: #888; margin-bottom: 5px;">REGULAR SLOT</h4>
+        <p class="price" style="font-size: 18px; font-weight: bold; color: #fff; margin:0;">Open Booking</p>
+        <span style="color: #fff; font-size: 10px; margin-top: 15px; display: block; font-weight: bold; letter-spacing: 1px;">BUKA KATALOG PAKET REGULAR ➔</span>
+      </div>
+      
+      <div class="price-box" onclick="switchPage('page-instan')" style="cursor: pointer; transition: 0.3s; background: #111; border: 1px solid #333; padding: 20px; border-radius: 8px; margin-bottom: 15px;">
+        <h4 style="font-size: 14px; color: #888; margin-bottom: 5px;">INSTANT SLOT</h4>
+        <p class="price" style="font-size: 18px; font-weight: bold; color: #fff; margin:0;">Priority Post</p>
+        <span style="color: #fff; font-size: 10px; margin-top: 15px; display: block; font-weight: bold; letter-spacing: 1px;">BUKA KATALOG PAKET INSTAN ➔</span>
+      </div>
+      
+      <button class="btn-solid" style="margin-top: 20px; width: 100%;" onclick="window.open('https://wa.me/62811143807', '_blank')">HUBUNGI ADMIN</button>
+    </div>
+  </div>
+      
+
+    <div id="page-regular" class="page-section">
+    <div class="page-header">
+      <button onclick="switchPage('page-paidpromote')" style="background:none; border:none; color:#888; font-size:12px; font-weight:bold; cursor:pointer; margin-bottom:20px; letter-spacing:1px;">← KEMBALI</button>
+      <h1>PAKET REGULAR</h1>
+      <div class="divider"></div>
+      <p style="text-align: center; color: #aaa; font-size: 13px;">Pilih paket regular yang sesuai dengan kebutuhan agensi Anda.</p>
+    </div>
+    <div class="page-body">
+      
+      <div class="package-card">
+        <h3>PAKET A</h3>
+        <p class="pkg-price">Rp 10.000</p>
+        <ul class="pkg-benefits">
+          <li>✦ Diposting di Main Channel RVN CLUB</li>
+          <li>✦ Keep post 1 Hari</li>
+        </ul>
+        <button class="btn-solid btn-full" onclick="window.open('https://wa.me/62811143807?text=Halo%20Miner,%20saya%20mau%20order%20Paid%20Promote%20Paket%20A', '_blank')">BOOKING PAKET A</button>
+      </div>
+
+      <div class="package-card">
+        <h3>PAKET B</h3>
+        <p class="pkg-price">Rp 15.000</p>
+        <ul class="pkg-benefits">
+          <li>✦ Diposting di Main Channel RVN CLUB</li>
+          <li>✦ Keep post 3 Hari</li>
+        </ul>
+        <button class="btn-solid btn-full" onclick="window.open('https://wa.me/62811143807?text=Halo%20Miner,%20saya%20mau%20order%20Paid%20Promote%20Paket%20B', '_blank')">BOOKING PAKET B</button>
+      </div>
+
+      <div class="package-card">
+        <h3>PAKET C</h3>
+        <p class="pkg-price">Rp 20.000</p>
+        <ul class="pkg-benefits">
+          <li>✦ Diposting di Main Channel RVN CLUB</li>
+          <li>✦ Keep post 7 Hari</li>
+          <li>✦ Diposting saat Rush Hour</li>
+        </ul>
+        <button class="btn-solid btn-full" onclick="window.open('https://wa.me/62811143807?text=Halo%20Miner,%20saya%20mau%20order%20Paid%20Promote%20Paket%20C', '_blank')">BOOKING PAKET C</button>
+      </div>
+
+      <div class="package-card" style="border-color: #555;"> <h3>PAKET SPESIAL</h3>
+        <p class="pkg-price">Rp 45.000</p>
+        <ul class="pkg-benefits">
+          <li>✦ Diposting di Main Channel RVN CLUB</li>
+          <li>✦ Keep post 14 Hari</li>
+          <li>✦ Diposting di Tiktok RVN CLUB</li>
+        </ul>
+        <button class="btn-solid btn-full" onclick="window.open('https://wa.me/62811143807?text=Halo%20Miner,%20saya%20mau%20order%20Paid%20Promote%20Paket%20Spesial', '_blank')">BOOKING PAKET SPESIAL</button>
+      </div>
+
+      <div class="package-card" style="border-color: #fff;"> <h3>PAKET ULTIMATE <span style="background:#fff; color:#000; font-size:9px; padding:2px 5px; border-radius:3px; vertical-align:middle;">BEST</span></h3>
+        <p class="pkg-price">Rp 85.000</p>
+        <ul class="pkg-benefits">
+          <li>✦ Diposting di Seluruh Platform RVN CLUB</li>
+          <li>✦ Postingan Tidak Dihapus</li>
+          <li>✦ Pin Post 24 Jam</li>
+          <li>✦ Free Promosi di Website</li>
+          <li>✦ Dibuatkan Free Video Konten Kustom</li>
+        </ul>
+        <button class="btn-solid btn-full" onclick="window.open('https://wa.me/62811143807?text=Halo%20Miner,%20saya%20mau%20order%20Paid%20Promote%20Paket%20Ultimate', '_blank')">BOOKING PAKET ULTIMATE</button>
+      </div>
+
+    </div>
+  </div>
+
+  <div id="page-instan" class="page-section">
+    <div class="page-header">
+      <button onclick="switchPage('page-paidpromote')" style="background:none; border:none; color:#888; font-size:12px; font-weight:bold; cursor:pointer; margin-bottom:20px; letter-spacing:1px;">← KEMBALI</button>
+      <h1>PAKET INSTAN</h1>
+      <div class="divider"></div>
+      <p style="text-align: center; color: #aaa; font-size: 13px;">Proses lebih cepat tanpa antrean panjang.</p>
+    </div>
+    <div class="page-body">
+
+      <div class="package-card" style="border-color: #fff;">
+        <h3>SUPER INSTAN <span style="background:#fff; color:#000; font-size:9px; padding:2px 5px; border-radius:3px; vertical-align:middle;">EXPRESS</span></h3>
+        <p class="pkg-price">Rp 20.000</p>
+        <ul class="pkg-benefits">
+          <li>✦ Diproses Langsung (Hari yang sama)</li>
+          <li>✦ Prioritas Utama</li>
+        </ul>
+        <button class="btn-solid btn-full" onclick="window.open('https://wa.me/62811143807?', '_blank')">BOOKING SEKARANG</button>
+      </div>
+      
+       <div class="package-card">
+        <h3>INSTAN < 3 HARI</h3>
+        <p class="pkg-price">Rp 15.000</p>
+        <ul class="pkg-benefits">
+          <li>✦ Diproses maksimal 3 Hari</li>
+          <li>✦ Benefit disesuaikan</li>
+        </ul>
+        <button class="btn-solid btn-full" onclick="window.open('https://wa.me/62811143807?', '_blank')">BOOKING SEKARANG</button>
+      </div>
+         
+         <div class="package-card">
+        <h3>INSTAN < 6 HARI</h3>
+        <p class="pkg-price">Rp 10.000</p>
+        <ul class="pkg-benefits">
+          <li>✦ Diproses maksimal 6 Hari</li>
+          <li>✦ Benefit disesuaikan</li>
+        </ul>
+        <button class="btn-solid btn-full" onclick="window.open('https://wa.me/62811143807?', '_blank')">BOOKING SEKARANG</button>
+      </div>
+      
+      <div class="package-card">
+        <h3>INSTAN < 12 HARI</h3>
+        <p class="pkg-price">Rp 5.000</p>
+        <ul class="pkg-benefits">
+          <li>✦ Diproses maksimal 12 Hari</li>
+          <li>✦ Benefit disesuaikan</li>
+        </ul>
+        <button class="btn-solid btn-full" onclick="window.open('https://wa.me/62811143807?', '_blank')">BOOKING SEKARANG</button>
+      </div>
+
+    </div>
+  </div>
+
+  <div id="page-report" class="page-section">
+
+    <div class="page-header">
+
+      <h1>REPORT CENTER</h1>
+
+    </div>
+
+    <div class="page-body">
+
+      <p><strong>Layanan Pengaduan Publik</strong></p>
+
+      <p style="color: #aaa; font-size: 13px; margin-bottom: 20px;">Kami menyediakan wadah bagi siapa saja yang merasa dirugikan oleh pihak-pihak tertentu di dunia RVN. Setiap laporan yang masuk akan ditinjau secara objektif.</p>
+
+      <p style="color: #aaa; font-size: 13px; margin-bottom: 20px;">RVN CLUB hanya menerima laporan yang berdampak pada kepentingan publik dan merugikan banyak pihak di dunia RVN.
+Mohon diperhatikan bahwa kami <strong>TIDAK MENERIMA</strong> pengaduan terkait:</p>
+        <p style="color: #aaa; font-size: 13px; margin-bottom: 20px;"><strong>Permasalahan Internal Agensi:</strong> Segala konflik atau kebijakan di dalam agensi tertentu harus diselesaikan melalui manajemen agensi masing-masing.</p>
+          <p style="color: #aaa; font-size: 13px; margin-bottom: 20px;"><strong>Masalah Antar-Personal:</strong> Perselisihan pribadi atau konflik individu yang tidak merugikan khalayak umum wajib diselesaikan secara pribadi oleh pihak-pihak yang terlibat.</p>
+
+      <ul class="report-list">
+        <li><strong>Bukti Kuat:</strong> Wajib menyertakan bukti autentik.</li>
+        <li><strong>Kerugian Publik:</strong> Kasus harus merugikan banyak pihak, bukan permasalahan personal.</li>
+        <li><strong>Kriteria:</strong> Tidak menerima kasus TG dan Faker Line.</li>
+        <li><strong>Kerahasiaan:</strong> Identitas pelapor dijamin aman.</li>
+      </ul>
+
+      <button class="btn-outline" style="width: 100%; margin-top: 30px;" onclick="openReportPopup()">BUAT LAPORAN BARU</button>
+    </div>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <div class="social-icons">
+    <a href="https://www.instagram.com/rvnclub_ofc?igsh=ZGF6YnN4NXhibnE5&utm_source=qr" target="_blank" ><img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Instagram.png" alt="IG">
+  </a>
+    <a href="https://www.tiktok.com/@rvn_club_official?" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e8/Tiktok_logo.png" alt="TT">
+  </a>
+    <a href="https://www.youtube.com/channel/UC04Dx_lLJxtJorQwF4nTejQ" target="_blank" ><img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" alt="YT">
+  </a>
+  </div>
+  
+  <h3>RVN CLUB</h3>
+  
+  <div class="contact-info">
+    <p>Email: <a href="mailto:official@rvnclub.my.id">official@rvnclub.my.id</a></p>
+    <p>Telp: <a href="tel:+62811143807">+62 811-143-807</a></p>
+  </div>
+  
+  <div class="copyright">
+    <p>EST. 2024 ✦ RVN CLUB OFFICIAL</p>
+    <p>©RVN CLUB. ALL RIGHTS RESERVED.</p>
+  </div>
+</footer>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
